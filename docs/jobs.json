@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T14:10:59+00:00",
- "job_count": 94,
+ "generated_at": "2026-11-30T16:50:54+00:00",
+ "job_count": 99,
  "sources": [
   {
    "name": "University of Oulu",
@@ -15,7 +15,7 @@
    "short": "Aalto",
    "url": "https://www.aalto.fi/en/open-positions",
    "status": "ok",
-   "count": 31,
+   "count": 30,
    "verified": true
   },
   {
@@ -31,7 +31,7 @@
    "short": "Åbo Akademi",
    "url": "https://abo.rekrytointi.com/paikat/index.php?o=A_LOJ&list=1&key=&lang=en",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "verified": true
   },
   {
@@ -39,7 +39,7 @@
    "short": "Tampere",
    "url": "https://www.tuni.fi/en/about-us/working-at-tampere-universities/open-positions-at-tampere-university",
    "status": "ok",
-   "count": 21,
+   "count": 27,
    "verified": true
   },
   {
@@ -55,7 +55,7 @@
    "short": "Jyväskylä",
    "url": "https://www.jyu.fi/en/about-us/work-with-us/current-vacancies-at-the-university-of-jyvaskyla",
    "status": "ok",
-   "count": 14,
+   "count": 13,
    "verified": true
   },
   {
@@ -103,26 +103,8 @@
  ],
  "jobs": [
   {
-   "title": "Assistant Professor, Power Electronics",
-   "url": "https://www.aalto.fi/en/open-positions/assistant-professor-power-electronics",
-   "unit": null,
-   "deadline": "2026-11-29",
-   "university": "Aalto University",
-   "university_short": "Aalto",
-   "category": "Professor"
-  },
-  {
-   "title": "Doctoral Researcher, PlanetaryMind -project",
-   "url": "https://ats.talentadore.com/apply/vaitoskirjatutkija-planetary-mind-hanke/DPVNYv?lang=en",
-   "unit": "Faculty of Sport and Health Sciences",
-   "deadline": "2026-11-29",
-   "university": "University of Jyväskylä",
-   "university_short": "Jyväskylä",
-   "category": "Doctoral"
-  },
-  {
    "title": "Assistant Professor (tenure track) in Management & Organisation / Biträdande professor (tenure track, nivå 1) i företagsledning och organisation",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=397&key=&o=A_RJ&rspvt=afsjra6t5iww80ssosk8wsws4w4k40s",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=397&key=&o=A_RJ&rspvt=6f594gn0axwk4cc88cw4gwcs0cowog",
    "unit": null,
    "deadline": "2026-11-30",
    "university": "Hanken School of Economics",
@@ -293,7 +275,7 @@
   },
   {
    "title": "Dataskyddsombud",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1055&key=&o=A_RJ&rspvt=6elyy8kpbhoogg0os8w04kkkwwco0cw",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1055&key=&o=A_RJ&rspvt=qjcye4wed34wwc0oooc4oww0o8wossw",
    "unit": null,
    "deadline": "2026-12-01",
    "university": "Åbo Akademi University",
@@ -320,7 +302,7 @@
   },
   {
    "title": "Project Researcher (PhD. Student), Vibration and Control (Energy Technology)",
-   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1145&key=&o=A_RJ&rspvt=trpq0lx5mtwo8gsgcswokko48s04ooc",
+   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1145&key=&o=A_RJ&rspvt=aeru62ryb20wccw4wo4gwg0g080k0os",
    "unit": null,
    "deadline": "2026-12-03",
    "university": "University of Vaasa",
@@ -329,7 +311,7 @@
   },
   {
    "title": "Yliopisto-opettaja tai yliopistonlehtori (Tietojärjestelmätiede)",
-   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1139&key=&o=A_RJ&rspvt=trpq0lx5mtwo8gsgcswokko48s04ooc",
+   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1139&key=&o=A_RJ&rspvt=aeru62ryb20wccw4wo4gwg0g080k0os",
    "unit": null,
    "deadline": "2026-12-03",
    "university": "University of Vaasa",
@@ -437,7 +419,7 @@
   },
   {
    "title": "IT-suunnittelupäällikkö",
-   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1152&key=&o=A_RJ&rspvt=trpq0lx5mtwo8gsgcswokko48s04ooc",
+   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1152&key=&o=A_RJ&rspvt=aeru62ryb20wccw4wo4gwg0g080k0os",
    "unit": null,
    "deadline": "2026-12-09",
    "university": "University of Vaasa",
@@ -553,6 +535,15 @@
    "category": "Professor"
   },
   {
+   "title": "Administrativ koordinator för Skolresurs",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1057&key=&o=A_RJ&rspvt=qjcye4wed34wwc0oooc4oww0o8wossw",
+   "unit": null,
+   "deadline": "2026-12-15",
+   "university": "Åbo Akademi University",
+   "university_short": "Åbo Akademi",
+   "category": "Other"
+  },
+  {
    "title": "Doctoral Researcher (1-2 positions) Deep Learning Theory and Methodology / Väitöskirjatutkija (1-2 tehtävää)",
    "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230",
    "unit": null,
@@ -652,6 +643,24 @@
    "category": "Researcher"
   },
   {
+   "title": "Tutkimusapulainen (Ligniinin vaikutus kumin vulkanoitumiseen)/ Research Assistant (Effect of lignin on rubber vulcanization)",
+   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3240",
+   "unit": null,
+   "deadline": "2026-12-15",
+   "university": "Tampere University",
+   "university_short": "Tampere",
+   "category": "Other"
+  },
+  {
+   "title": "Tutkimusapulainen (Ligniinin vaikutus kumin vulkanoitumiseen)/ Research Assistant (Effect of lignin on rubber vulcanization)",
+   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=1&jid=3240",
+   "unit": null,
+   "deadline": "2026-12-15",
+   "university": "Tampere University",
+   "university_short": "Tampere",
+   "category": "Other"
+  },
+  {
    "title": "Doctoral Researcher in X-ray Imaging of Fungal Decay and Moisture Transport in Wood",
    "url": "https://ats.talentadore.com/apply/doctoral-researcher-in-x-ray-imaging-of-fungal-decay-and-moisture-transport-in-wood/mXwGXd",
    "unit": "Department of Physics",
@@ -688,6 +697,24 @@
    "category": "Professor"
   },
   {
+   "title": "Väitöskirjatutkija / Doctoral Researcher (LONE-MIND From Social Needs to Neural Signatures: Understanding Childhood Loneliness)",
+   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3242",
+   "unit": null,
+   "deadline": "2026-12-20",
+   "university": "Tampere University",
+   "university_short": "Tampere",
+   "category": "Doctoral"
+  },
+  {
+   "title": "Väitöskirjatutkija / Doctoral Researcher (LONE-MIND From Social Needs to Neural Signatures: Understanding Childhood Loneliness)",
+   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=1&jid=3242",
+   "unit": null,
+   "deadline": "2026-12-20",
+   "university": "Tampere University",
+   "university_short": "Tampere",
+   "category": "Doctoral"
+  },
+  {
    "title": "Doctoral Researcher (Multiscale testing and simulation of fibre reinforced composites) / Väitöskirjatutkija (Kuitulujitettujen komposiittien moniskaalainen testaus ja simulointi)",
    "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3241",
    "unit": null,
@@ -712,6 +739,24 @@
    "deadline": "2026-12-21",
    "university": "University of Eastern Finland",
    "university_short": "UEF",
+   "category": "Doctoral"
+  },
+  {
+   "title": "Doctoral Researcher / Väitöskirjatutkija (Microelectronics/IC Design)",
+   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3244",
+   "unit": null,
+   "deadline": "2026-12-21",
+   "university": "Tampere University",
+   "university_short": "Tampere",
+   "category": "Doctoral"
+  },
+  {
+   "title": "Doctoral Researcher / Väitöskirjatutkija (Microelectronics/IC Design)",
+   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=1&jid=3244",
+   "unit": null,
+   "deadline": "2026-12-21",
+   "university": "Tampere University",
+   "university_short": "Tampere",
    "category": "Doctoral"
   },
   {
@@ -851,7 +896,7 @@
   },
   {
    "title": "Lektor/Universitetslektor i Marknadsföring (tenure track), Universitetslärare i Marknadsföring (tidsbunden)",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=afsjra6t5iww80ssosk8wsws4w4k40s",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=6f594gn0axwk4cc88cw4gwcs0cowog",
    "unit": null,
    "deadline": "2027-01-21",
    "university": "Hanken School of Economics",
@@ -860,7 +905,7 @@
   },
   {
    "title": "Postdoctoral Researcher in Economics - Artificial Intelligence and Labour Markets / Postdoktoral forskare i nationalekonomi - Artificiell intelligens och arbetsmarknader",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=afsjra6t5iww80ssosk8wsws4w4k40s",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=6f594gn0axwk4cc88cw4gwcs0cowog",
    "unit": null,
    "deadline": "2027-01-24",
    "university": "Hanken School of Economics",
