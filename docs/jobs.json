@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T16:55:16+00:00",
- "job_count": 93,
+ "generated_at": "2026-12-08T16:36:50+00:00",
+ "job_count": 92,
  "sources": [
   {
    "name": "University of Oulu",
@@ -15,7 +15,7 @@
    "short": "Aalto",
    "url": "https://www.aalto.fi/en/open-positions",
    "status": "ok",
-   "count": 28,
+   "count": 27,
    "verified": true
   },
   {
@@ -31,7 +31,7 @@
    "short": "Åbo Akademi",
    "url": "https://abo.rekrytointi.com/paikat/index.php?o=A_LOJ&list=1&key=&lang=en",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "verified": true
   },
   {
@@ -47,7 +47,7 @@
    "short": "UEF",
    "url": "https://www.uef.fi/en/open-positions",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "verified": true
   },
   {
@@ -103,24 +103,6 @@
  ],
  "jobs": [
   {
-   "title": "Doctoral Researcher, Textile Chemistry",
-   "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-textile-chemistry-0",
-   "unit": null,
-   "deadline": "2026-12-07",
-   "university": "Aalto University",
-   "university_short": "Aalto",
-   "category": "Doctoral"
-  },
-  {
-   "title": "Postdoctoral Researcher, Computational Engineering",
-   "url": "https://uef.varbi.com/en/what:job/jobID:992569/type:job/where:4/apply:1",
-   "unit": "The Faculty of Science, Forestry and Technology, Department of Technical Physics, Kuopio",
-   "deadline": "2026-12-07",
-   "university": "University of Eastern Finland",
-   "university_short": "UEF",
-   "category": "Postdoc"
-  },
-  {
    "title": "Two Doctoral Researchers, Applied Language Studies",
    "url": "https://ats.talentadore.com/apply/two-doctoral-researchers-applied-language-studies/DGy43g",
    "unit": "Centre for Applied Language Studies",
@@ -149,7 +131,7 @@
   },
   {
    "title": "IT-suunnittelupäällikkö",
-   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1152&key=&o=A_RJ&rspvt=2qi347n6igowkkwg8888cckccs4c0c8",
+   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1152&key=&o=A_RJ&rspvt=pefxgnmjgeoco0c404ocsg8s0oosg4k",
    "unit": null,
    "deadline": "2026-12-09",
    "university": "University of Vaasa",
@@ -265,8 +247,17 @@
    "category": "Professor"
   },
   {
+   "title": "University Lecturer or University Teacher in English Language with specialization in linguistics",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1061&key=&o=A_RJ&rspvt=h43jmns1kxcsg4cg8ckc0wc444kgsos",
+   "unit": null,
+   "deadline": "2026-12-14",
+   "university": "Åbo Akademi University",
+   "university_short": "Åbo Akademi",
+   "category": "Teaching"
+  },
+  {
    "title": "Administrativ koordinator för Skolresurs",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1057&key=&o=A_RJ&rspvt=cjcbvq8es1cs84coso0000w808s8ssg",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1057&key=&o=A_RJ&rspvt=h43jmns1kxcsg4cg8ckc0wc444kgsos",
    "unit": null,
    "deadline": "2026-12-15",
    "university": "Åbo Akademi University",
@@ -419,7 +410,7 @@
   },
   {
    "title": "Yliopisto-opettaja tai yliopistonlehtori (Tietojärjestelmätiede)",
-   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1139&key=&o=A_RJ&rspvt=2qi347n6igowkkwg8888cckccs4c0c8",
+   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1139&key=&o=A_RJ&rspvt=pefxgnmjgeoco0c404ocsg8s0oosg4k",
    "unit": null,
    "deadline": "2026-12-16",
    "university": "University of Vaasa",
@@ -599,7 +590,7 @@
   },
   {
    "title": "Doctoral Researcher in the field of volatile-plant interaction, 1.2.2027-31.12.2028",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1058&key=&o=A_RJ&rspvt=cjcbvq8es1cs84coso0000w808s8ssg",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1058&key=&o=A_RJ&rspvt=h43jmns1kxcsg4cg8ckc0wc444kgsos",
    "unit": null,
    "deadline": "2027-01-04",
    "university": "Åbo Akademi University",
@@ -644,7 +635,7 @@
   },
   {
    "title": "Doktorand i hälsovetenskaper",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1059&key=&o=A_RJ&rspvt=cjcbvq8es1cs84coso0000w808s8ssg",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1059&key=&o=A_RJ&rspvt=h43jmns1kxcsg4cg8ckc0wc444kgsos",
    "unit": null,
    "deadline": "2027-01-08",
    "university": "Åbo Akademi University",
@@ -779,7 +770,7 @@
   },
   {
    "title": "Lektor/Universitetslektor i Marknadsföring (tenure track), Universitetslärare i Marknadsföring (tidsbunden)",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=9hznv1mm5s8488scc84owww8k4wk0sg",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=ffhqerpiz808kwsk4wwkkw0gg88o4kk",
    "unit": null,
    "deadline": "2027-01-21",
    "university": "Hanken School of Economics",
@@ -788,7 +779,7 @@
   },
   {
    "title": "Postdoctoral Researcher in Economics - Artificial Intelligence and Labour Markets / Postdoktoral forskare i nationalekonomi - Artificiell intelligens och arbetsmarknader",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=9hznv1mm5s8488scc84owww8k4wk0sg",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=ffhqerpiz808kwsk4wwkkw0gg88o4kk",
    "unit": null,
    "deadline": "2027-01-24",
    "university": "Hanken School of Economics",
@@ -806,7 +797,7 @@
   },
   {
    "title": "Lektor i finansiell ekonomi (tenure track)",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=412&key=&o=A_RJ&rspvt=9hznv1mm5s8488scc84owww8k4wk0sg",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=412&key=&o=A_RJ&rspvt=ffhqerpiz808kwsk4wwkkw0gg88o4kk",
    "unit": null,
    "deadline": "2027-01-25",
    "university": "Hanken School of Economics",
@@ -815,7 +806,7 @@
   },
   {
    "title": "Doctoral Researcher in Political Science",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1060&key=&o=A_RJ&rspvt=cjcbvq8es1cs84coso0000w808s8ssg",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1060&key=&o=A_RJ&rspvt=h43jmns1kxcsg4cg8ckc0wc444kgsos",
    "unit": null,
    "deadline": "2027-01-29",
    "university": "Åbo Akademi University",
@@ -830,15 +821,6 @@
    "university": "Aalto University",
    "university_short": "Aalto",
    "category": "Doctoral"
-  },
-  {
-   "title": "Assistant Professor, Experimental Quantum Physics",
-   "url": "https://www.aalto.fi/en/open-positions/assistant-professor-experimental-quantum-physics",
-   "unit": null,
-   "deadline": "2027-01-31",
-   "university": "Aalto University",
-   "university_short": "Aalto",
-   "category": "Professor"
   },
   {
    "title": "Business Developers in Deep Tech (R2B)",
@@ -920,6 +902,15 @@
    "university": "Aalto University",
    "university_short": "Aalto",
    "category": "Postdoc"
+  },
+  {
+   "title": "Assistant Professor, Marketing",
+   "url": "https://www.aalto.fi/en/open-positions/assistant-professor-marketing",
+   "unit": null,
+   "deadline": "2027-02-28",
+   "university": "Aalto University",
+   "university_short": "Aalto",
+   "category": "Professor"
   },
   {
    "title": "Visiting Researcher in Aalto University School of Arts, Design and Architecture (unfunded position)",
