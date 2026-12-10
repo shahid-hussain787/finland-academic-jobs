@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T18:53:23+00:00",
- "job_count": 96,
+ "generated_at": "2026-12-10T20:48:31+00:00",
+ "job_count": 95,
  "sources": [
   {
    "name": "University of Oulu",
@@ -15,7 +15,7 @@
    "short": "Aalto",
    "url": "https://www.aalto.fi/en/open-positions",
    "status": "ok",
-   "count": 29,
+   "count": 28,
    "verified": true
   },
   {
@@ -23,7 +23,7 @@
    "short": "Vaasa",
    "url": "https://uva.rekrytointi.com/paikat/?o=A_LOJ&list=6&lang=en",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "verified": true
   },
   {
@@ -55,7 +55,7 @@
    "short": "Jyväskylä",
    "url": "https://www.jyu.fi/en/about-us/work-with-us/current-vacancies-at-the-university-of-jyvaskyla",
    "status": "ok",
-   "count": 8,
+   "count": 7,
    "verified": true
   },
   {
@@ -63,7 +63,7 @@
    "short": "Hanken",
    "url": "https://hanken.rekrytointi.com/paikat/index.php?o=A_LOJ&list=1&lang=en",
    "status": "ok",
-   "count": 3,
+   "count": 5,
    "verified": true
   },
   {
@@ -102,42 +102,6 @@
   }
  ],
  "jobs": [
-  {
-   "title": "HR Generalist",
-   "url": "https://www.aalto.fi/en/open-positions/hr-generalist-16",
-   "unit": null,
-   "deadline": "2026-12-09",
-   "university": "Aalto University",
-   "university_short": "Aalto",
-   "category": "Other"
-  },
-  {
-   "title": "IT-suunnittelupäällikkö",
-   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1152&key=&o=A_RJ&rspvt=cd9pdl7chj40oogokc80w4g8k04g4ss",
-   "unit": null,
-   "deadline": "2026-12-09",
-   "university": "University of Vaasa",
-   "university_short": "Vaasa",
-   "category": "Other"
-  },
-  {
-   "title": "Network Designer",
-   "url": "https://ats.talentadore.com/apply/verkkosuunnittelija/Dap9qJ?lang=en",
-   "unit": null,
-   "deadline": "2026-12-09",
-   "university": "University of Jyväskylä",
-   "university_short": "Jyväskylä",
-   "category": "Other"
-  },
-  {
-   "title": "Project Manager",
-   "url": "https://ats.talentadore.com/apply/projektipaallikko/ZjaOwp?lang=en",
-   "unit": null,
-   "deadline": "2026-12-09",
-   "university": "University of Jyväskylä",
-   "university_short": "Jyväskylä",
-   "category": "Other"
-  },
   {
    "title": "Pre-Business Developer for future health tech startup",
    "url": "https://www.aalto.fi/en/open-positions/pre-business-developer-for-future-health-tech-startup",
@@ -230,7 +194,7 @@
   },
   {
    "title": "University Lecturer or University Teacher in English Language with specialization in linguistics",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1061&key=&o=A_RJ&rspvt=sppd62txfas88gso0kscsgcos08gwc8",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1061&key=&o=A_RJ&rspvt=eg3m561miv400sw4wkcw88cow0o0w8c",
    "unit": null,
    "deadline": "2026-12-14",
    "university": "Åbo Akademi University",
@@ -239,7 +203,7 @@
   },
   {
    "title": "Administrativ koordinator för Skolresurs",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1057&key=&o=A_RJ&rspvt=sppd62txfas88gso0kscsgcos08gwc8",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1057&key=&o=A_RJ&rspvt=eg3m561miv400sw4wkcw88cow0o0w8c",
    "unit": null,
    "deadline": "2026-12-15",
    "university": "Åbo Akademi University",
@@ -392,7 +356,7 @@
   },
   {
    "title": "Yliopisto-opettaja tai yliopistonlehtori (Tietojärjestelmätiede)",
-   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1139&key=&o=A_RJ&rspvt=cd9pdl7chj40oogokc80w4g8k04g4ss",
+   "url": "https://uva.rekrytointi.com/paikat/index.php?jid=1139&key=&o=A_RJ&rspvt=hv2ijr020k8cgcokgkcooogo4os4ogk",
    "unit": null,
    "deadline": "2026-12-16",
    "university": "University of Vaasa",
@@ -581,7 +545,7 @@
   },
   {
    "title": "Doctoral Researcher in the field of volatile-plant interaction, 1.2.2027-31.12.2028",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1058&key=&o=A_RJ&rspvt=sppd62txfas88gso0kscsgcos08gwc8",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1058&key=&o=A_RJ&rspvt=eg3m561miv400sw4wkcw88cow0o0w8c",
    "unit": null,
    "deadline": "2027-01-04",
    "university": "Åbo Akademi University",
@@ -626,7 +590,7 @@
   },
   {
    "title": "Sekreterare",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1062&key=&o=A_RJ&rspvt=sppd62txfas88gso0kscsgcos08gwc8",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1062&key=&o=A_RJ&rspvt=eg3m561miv400sw4wkcw88cow0o0w8c",
    "unit": null,
    "deadline": "2027-01-07",
    "university": "Åbo Akademi University",
@@ -635,7 +599,7 @@
   },
   {
    "title": "Doktorand i hälsovetenskaper",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1059&key=&o=A_RJ&rspvt=sppd62txfas88gso0kscsgcos08gwc8",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1059&key=&o=A_RJ&rspvt=eg3m561miv400sw4wkcw88cow0o0w8c",
    "unit": null,
    "deadline": "2027-01-08",
    "university": "Åbo Akademi University",
@@ -662,7 +626,7 @@
   },
   {
    "title": "Klinisk koordinator för logopedi och psykologi",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1063&key=&o=A_RJ&rspvt=sppd62txfas88gso0kscsgcos08gwc8",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1063&key=&o=A_RJ&rspvt=eg3m561miv400sw4wkcw88cow0o0w8c",
    "unit": null,
    "deadline": "2027-01-11",
    "university": "Åbo Akademi University",
@@ -677,6 +641,24 @@
    "university": "University of Eastern Finland",
    "university_short": "UEF",
    "category": "Postdoc"
+  },
+  {
+   "title": "Vaasa Startup Factory Internship: Community & Marketing Intern",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=413&key=&o=A_RJ&rspvt=k0l24gl6fsgsk8wo4o8cks8oc4owswg",
+   "unit": null,
+   "deadline": "2027-01-11",
+   "university": "Hanken School of Economics",
+   "university_short": "Hanken",
+   "category": "Other"
+  },
+  {
+   "title": "Laboratory Technician, Molecular Genetics",
+   "url": "https://ats.talentadore.com/apply/laboratoriomestari-molekyyligenetiikka/ZjavEE?lang=en",
+   "unit": null,
+   "deadline": "2027-01-12",
+   "university": "University of Jyväskylä",
+   "university_short": "Jyväskylä",
+   "category": "Other"
   },
   {
    "title": "Tenure track position, Information Security (Assistant Professor, Associate Professor, or Professor), 2 positions / Tenure track -tehtävät, tietoturva, 2 tehtävää",
@@ -704,6 +686,15 @@
    "university": "University of Jyväskylä",
    "university_short": "Jyväskylä",
    "category": "Doctoral"
+  },
+  {
+   "title": "Postdoctoral Researcher in Entrepreneurship",
+   "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-entrepreneurship",
+   "unit": null,
+   "deadline": "2027-01-15",
+   "university": "Aalto University",
+   "university_short": "Aalto",
+   "category": "Postdoc"
   },
   {
    "title": "Postdoctoral Researcher in Experimental Nuclear Physics",
@@ -797,7 +788,7 @@
   },
   {
    "title": "Lektor/Universitetslektor i Marknadsföring (tenure track), Universitetslärare i Marknadsföring (tidsbunden)",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=mtfscjux7uo00s004w8gcg0wooo844o",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=k0l24gl6fsgsk8wo4o8cks8oc4owswg",
    "unit": null,
    "deadline": "2027-01-21",
    "university": "Hanken School of Economics",
@@ -806,7 +797,7 @@
   },
   {
    "title": "Postdoctoral Researcher in Economics - Artificial Intelligence and Labour Markets / Postdoktoral forskare i nationalekonomi - Artificiell intelligens och arbetsmarknader",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=mtfscjux7uo00s004w8gcg0wooo844o",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=k0l24gl6fsgsk8wo4o8cks8oc4owswg",
    "unit": null,
    "deadline": "2027-01-24",
    "university": "Hanken School of Economics",
@@ -824,7 +815,7 @@
   },
   {
    "title": "Lektor i finansiell ekonomi (tenure track)",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=412&key=&o=A_RJ&rspvt=mtfscjux7uo00s004w8gcg0wooo844o",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=412&key=&o=A_RJ&rspvt=k0l24gl6fsgsk8wo4o8cks8oc4owswg",
    "unit": null,
    "deadline": "2027-01-25",
    "university": "Hanken School of Economics",
@@ -833,7 +824,7 @@
   },
   {
    "title": "Doctoral Researcher in Political Science",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1060&key=&o=A_RJ&rspvt=sppd62txfas88gso0kscsgcos08gwc8",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1060&key=&o=A_RJ&rspvt=eg3m561miv400sw4wkcw88cow0o0w8c",
    "unit": null,
    "deadline": "2027-01-29",
    "university": "Åbo Akademi University",
@@ -866,15 +857,6 @@
    "university": "Aalto University",
    "university_short": "Aalto",
    "category": "Other"
-  },
-  {
-   "title": "Postdoctoral Researcher in Biodiversity Economics",
-   "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-biodiversity-economics",
-   "unit": null,
-   "deadline": "2027-01-31",
-   "university": "Aalto University",
-   "university_short": "Aalto",
-   "category": "Postdoc"
   },
   {
    "title": "Postdoctoral Researcher in the Economics of Information",
@@ -949,10 +931,19 @@
    "category": "Professor"
   },
   {
+   "title": "Assistent på deltid",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=414&key=&o=A_RJ&rspvt=k0l24gl6fsgsk8wo4o8cks8oc4owswg",
+   "unit": null,
+   "deadline": "2027-12-20",
+   "university": "Hanken School of Economics",
+   "university_short": "Hanken",
+   "category": "Other"
+  },
+  {
    "title": "Visiting Researcher in Aalto University School of Arts, Design and Architecture (unfunded position)",
    "url": "https://www.aalto.fi/en/open-positions/visiting-researcher-in-aalto-university-school-of-arts-design-and-architecture-unfunded-position",
    "unit": null,
-   "deadline": "2027-12-30",
+   "deadline": "2028-12-30",
    "university": "Aalto University",
    "university_short": "Aalto",
    "category": "Researcher"
