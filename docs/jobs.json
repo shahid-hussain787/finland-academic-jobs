@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T12:54:53+00:00",
- "job_count": 110,
+ "generated_at": "2026-12-22T12:38:05+00:00",
+ "job_count": 112,
  "sources": [
   {
    "name": "University of Oulu",
    "short": "Oulu",
    "url": "https://oulunyliopisto.varbi.com/en/",
    "status": "ok",
-   "count": 12,
+   "count": 13,
    "verified": true
   },
   {
@@ -15,7 +15,7 @@
    "short": "Aalto",
    "url": "https://www.aalto.fi/en/open-positions",
    "status": "ok",
-   "count": 36,
+   "count": 39,
    "verified": true
   },
   {
@@ -31,7 +31,7 @@
    "short": "Åbo Akademi",
    "url": "https://abo.rekrytointi.com/paikat/index.php?o=A_LOJ&list=1&key=&lang=en",
    "status": "ok",
-   "count": 5,
+   "count": 7,
    "verified": true
   },
   {
@@ -39,7 +39,7 @@
    "short": "Tampere",
    "url": "https://www.tuni.fi/en/about-us/working-at-tampere-universities/open-positions-at-tampere-university",
    "status": "ok",
-   "count": 41,
+   "count": 37,
    "verified": true
   },
   {
@@ -47,7 +47,7 @@
    "short": "UEF",
    "url": "https://www.uef.fi/en/open-positions",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "verified": true
   },
   {
@@ -55,7 +55,7 @@
    "short": "Jyväskylä",
    "url": "https://www.jyu.fi/en/about-us/work-with-us/current-vacancies-at-the-university-of-jyvaskyla",
    "status": "ok",
-   "count": 7,
+   "count": 8,
    "verified": true
   },
   {
@@ -72,7 +72,7 @@
    "url": "https://www.lut.fi/en/about-us/come-work-us/open-positions",
    "status": "error",
    "count": 0,
-   "error": "RuntimeError: https://lut.rekrytointi.com/paikat/?o=A_LOJ&list=1 -> ValueError: no table rows parsed — rekrytointi layout may have changed | https://lut.rekrytointi.com/paikat/?o=A_LOJ&list=4 -> ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without respons",
+   "error": "RuntimeError: https://lut.rekrytointi.com/paikat/?o=A_LOJ&list=1 -> ValueError: no table rows parsed — rekrytointi layout may have changed | https://lut.rekrytointi.com/paikat/?o=A_LOJ&list=4 -> ValueError: no table rows parsed — rekrytointi layout may have changed",
    "verified": true
   },
   {
@@ -102,69 +102,6 @@
   }
  ],
  "jobs": [
-  {
-   "title": "Doctoral Researcher (Multiscale testing and simulation of fibre reinforced composites) / Väitöskirjatutkija (Kuitulujitettujen komposiittien moniskaalainen testaus ja simulointi)",
-   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3241",
-   "unit": null,
-   "deadline": "2026-12-21",
-   "university": "Tampere University",
-   "university_short": "Tampere",
-   "category": "Doctoral"
-  },
-  {
-   "title": "Doctoral Researcher (Multiscale testing and simulation of fibre reinforced composites) / Väitöskirjatutkija (Kuitulujitettujen komposiittien moniskaalainen testaus ja simulointi)",
-   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=1&jid=3241",
-   "unit": null,
-   "deadline": "2026-12-21",
-   "university": "Tampere University",
-   "university_short": "Tampere",
-   "category": "Doctoral"
-  },
-  {
-   "title": "Doctoral Researcher (PhD Student), Plant Molecular Physiology in Forest Ecosystems",
-   "url": "https://uef.varbi.com/en/what:job/jobID:992182/type:job/where:4/apply:1",
-   "unit": "The Faculty of Science, Forestry and Technology, Department of Environmental and Biological Sciences, Kuopio",
-   "deadline": "2026-12-21",
-   "university": "University of Eastern Finland",
-   "university_short": "UEF",
-   "category": "Doctoral"
-  },
-  {
-   "title": "Doctoral Researcher / Väitöskirjatutkija (Microelectronics/IC Design)",
-   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3244",
-   "unit": null,
-   "deadline": "2026-12-21",
-   "university": "Tampere University",
-   "university_short": "Tampere",
-   "category": "Doctoral"
-  },
-  {
-   "title": "Doctoral Researcher / Väitöskirjatutkija (Microelectronics/IC Design)",
-   "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=1&jid=3244",
-   "unit": null,
-   "deadline": "2026-12-21",
-   "university": "Tampere University",
-   "university_short": "Tampere",
-   "category": "Doctoral"
-  },
-  {
-   "title": "Yliopisto-opettaja/yliopistonlehtori, suukirurgia",
-   "url": "https://oulunyliopisto.varbi.com/en/what:job/jobID:992116/",
-   "unit": "Lääketieteellinen tiedekunta, Väestöterveys",
-   "deadline": "2026-12-21",
-   "university": "University of Oulu",
-   "university_short": "Oulu",
-   "category": "Teaching"
-  },
-  {
-   "title": "Yliopisto-opettaja/yliopistonlehtori/yliopistotutkija, suupatologia",
-   "url": "https://oulunyliopisto.varbi.com/en/what:job/jobID:992087/",
-   "unit": "Lääketieteellinen tiedekunta, Väestöterveys",
-   "deadline": "2026-12-21",
-   "university": "University of Oulu",
-   "university_short": "Oulu",
-   "category": "Researcher"
-  },
   {
    "title": "Postdoctoral Research Fellow (AI and Mechanistic Modelling of Biological Responses) / Tutkijatohtori (tekoäly ja biologisten vasteiden mekanistinen mallinnus)",
    "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3243",
@@ -266,7 +203,7 @@
   },
   {
    "title": "Doctoral Researcher in the field of volatile-plant interaction, 1.2.2027-31.12.2028",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1058&key=&o=A_RJ&rspvt=fu42sr3nkwg88k0k88kooos8kcssk84",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1058&key=&o=A_RJ&rspvt=8ua8dfidjx8g8gwk4sc4w80c8kkk8o0",
    "unit": null,
    "deadline": "2027-01-04",
    "university": "Åbo Akademi University",
@@ -301,6 +238,15 @@
    "category": "Postdoc"
   },
   {
+   "title": "Project Controller",
+   "url": "https://www.aalto.fi/en/open-positions/project-controller-10",
+   "unit": null,
+   "deadline": "2027-01-06",
+   "university": "Aalto University",
+   "university_short": "Aalto",
+   "category": "Other"
+  },
+  {
    "title": "Staff Scientist in Computational Water and Food Systems Research",
    "url": "https://www.aalto.fi/en/open-positions/staff-scientist-in-computational-water-and-food-systems-research",
    "unit": null,
@@ -329,7 +275,7 @@
   },
   {
    "title": "Sekreterare",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1062&key=&o=A_RJ&rspvt=fu42sr3nkwg88k0k88kooos8kcssk84",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1062&key=&o=A_RJ&rspvt=8ua8dfidjx8g8gwk4sc4w80c8kkk8o0",
    "unit": null,
    "deadline": "2027-01-07",
    "university": "Åbo Akademi University",
@@ -338,7 +284,7 @@
   },
   {
    "title": "Doktorand i hälsovetenskaper",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1059&key=&o=A_RJ&rspvt=fu42sr3nkwg88k0k88kooos8kcssk84",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1059&key=&o=A_RJ&rspvt=8ua8dfidjx8g8gwk4sc4w80c8kkk8o0",
    "unit": null,
    "deadline": "2027-01-08",
    "university": "Åbo Akademi University",
@@ -374,7 +320,7 @@
   },
   {
    "title": "Administrativ koordinator",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=416&key=&o=A_RJ&rspvt=itficobslh4w400840cowo40cggskck",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=416&key=&o=A_RJ&rspvt=p75cvyicx7kgkws8ok8gs04swk0kssg",
    "unit": null,
    "deadline": "2027-01-11",
    "university": "Hanken School of Economics",
@@ -382,8 +328,26 @@
    "category": "Other"
   },
   {
+   "title": "Arkivarie",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1065&key=&o=A_RJ&rspvt=8ua8dfidjx8g8gwk4sc4w80c8kkk8o0",
+   "unit": null,
+   "deadline": "2027-01-11",
+   "university": "Åbo Akademi University",
+   "university_short": "Åbo Akademi",
+   "category": "Other"
+  },
+  {
+   "title": "Doktorand i psykologi",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1064&key=&o=A_RJ&rspvt=8ua8dfidjx8g8gwk4sc4w80c8kkk8o0",
+   "unit": null,
+   "deadline": "2027-01-11",
+   "university": "Åbo Akademi University",
+   "university_short": "Åbo Akademi",
+   "category": "Other"
+  },
+  {
    "title": "Klinisk koordinator för logopedi och psykologi",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1063&key=&o=A_RJ&rspvt=fu42sr3nkwg88k0k88kooos8kcssk84",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1063&key=&o=A_RJ&rspvt=8ua8dfidjx8g8gwk4sc4w80c8kkk8o0",
    "unit": null,
    "deadline": "2027-01-11",
    "university": "Åbo Akademi University",
@@ -437,7 +401,7 @@
   },
   {
    "title": "Studiekoordinator",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=415&key=&o=A_RJ&rspvt=itficobslh4w400840cowo40cggskck",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=415&key=&o=A_RJ&rspvt=p75cvyicx7kgkws8ok8gs04swk0kssg",
    "unit": null,
    "deadline": "2027-01-11",
    "university": "Hanken School of Economics",
@@ -446,7 +410,7 @@
   },
   {
    "title": "Vaasa Startup Factory Internship: Community & Marketing Intern",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=413&key=&o=A_RJ&rspvt=itficobslh4w400840cowo40cggskck",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=413&key=&o=A_RJ&rspvt=p75cvyicx7kgkws8ok8gs04swk0kssg",
    "unit": null,
    "deadline": "2027-01-11",
    "university": "Hanken School of Economics",
@@ -535,6 +499,15 @@
    "category": "Postdoc"
   },
   {
+   "title": "Development manager",
+   "url": "https://ats.talentadore.com/apply/kehittamispaallikko-matemaattis-luonnontieteellinen-tiedekunta/8dRJ4N?lang=en",
+   "unit": "Faculty of Mathematics and Science",
+   "deadline": "2027-01-17",
+   "university": "University of Jyväskylä",
+   "university_short": "Jyväskylä",
+   "category": "Other"
+  },
+  {
    "title": "Postdoctoral Researcher in Computational Catalysis",
    "url": "https://ats.talentadore.com/apply/postdoctoral-researcher-in-computational-catalysis/ZQ5kRO",
    "unit": "Department of Chemistry",
@@ -616,6 +589,15 @@
    "category": "Postdoc"
   },
   {
+   "title": "Yliopistoharjoittelija (viestintä), Kansainvälisten asioiden toimisto",
+   "url": "https://oulunyliopisto.varbi.com/en/what:job/jobID:1003724/",
+   "unit": "Palvelu- ja erillisyksiköt, Kansainvälisten asioiden toimisto",
+   "deadline": "2027-01-18",
+   "university": "University of Oulu",
+   "university_short": "Oulu",
+   "category": "Other"
+  },
+  {
    "title": "Assistant Professor, tenure track (Accounting, Corporate Reporting and Accountability) / Apulaisprofessori, tenure track (Laskentatoimi, yritysraportointi ja tilivelvollisuus)",
    "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3252",
    "unit": null,
@@ -653,7 +635,7 @@
   },
   {
    "title": "Lektor/Universitetslektor i Marknadsföring (tenure track), Universitetslärare i Marknadsföring (tidsbunden)",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=itficobslh4w400840cowo40cggskck",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=411&key=&o=A_RJ&rspvt=p75cvyicx7kgkws8ok8gs04swk0kssg",
    "unit": null,
    "deadline": "2027-01-21",
    "university": "Hanken School of Economics",
@@ -671,7 +653,7 @@
   },
   {
    "title": "Postdoctoral Researcher in Economics - Artificial Intelligence and Labour Markets / Postdoktoral forskare i nationalekonomi - Artificiell intelligens och arbetsmarknader",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=itficobslh4w400840cowo40cggskck",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=410&key=&o=A_RJ&rspvt=p75cvyicx7kgkws8ok8gs04swk0kssg",
    "unit": null,
    "deadline": "2027-01-24",
    "university": "Hanken School of Economics",
@@ -698,12 +680,21 @@
   },
   {
    "title": "Lektor i finansiell ekonomi (tenure track)",
-   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=412&key=&o=A_RJ&rspvt=itficobslh4w400840cowo40cggskck",
+   "url": "https://hanken.rekrytointi.com/paikat/index.php?jid=412&key=&o=A_RJ&rspvt=p75cvyicx7kgkws8ok8gs04swk0kssg",
    "unit": null,
    "deadline": "2027-01-25",
    "university": "Hanken School of Economics",
    "university_short": "Hanken",
    "category": "Professor"
+  },
+  {
+   "title": "OLED Technology Business Developer",
+   "url": "https://www.aalto.fi/en/open-positions/oled-technology-business-developer",
+   "unit": null,
+   "deadline": "2027-01-25",
+   "university": "Aalto University",
+   "university_short": "Aalto",
+   "category": "Other"
   },
   {
    "title": "Postdoctoral Research Fellow (Rydberg Atomic Quantum Receivers for 6G Non-Terrestrial Networks) / Tutkijatohtori (Rydberg-kvanttivastaanottimet tulevaisuuden 6G/satelliittijärjestelmissä)",
@@ -743,7 +734,7 @@
   },
   {
    "title": "Doctoral Researcher in Political Science",
-   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1060&key=&o=A_RJ&rspvt=fu42sr3nkwg88k0k88kooos8kcssk84",
+   "url": "https://abo.rekrytointi.com/paikat/index.php?jid=1060&key=&o=A_RJ&rspvt=8ua8dfidjx8g8gwk4sc4w80c8kkk8o0",
    "unit": null,
    "deadline": "2027-01-29",
    "university": "Åbo Akademi University",
@@ -760,17 +751,17 @@
    "category": "Doctoral"
   },
   {
-   "title": "Assistant Professor in Computer Science",
-   "url": "https://www.aalto.fi/en/open-positions/assistant-professor-in-computer-science-0",
+   "title": "2027 Summer Jobs at the Department of Electronics and Nanoengineering",
+   "url": "https://www.aalto.fi/en/open-positions/2027-summer-jobs-at-the-department-of-electronics-and-nanoengineering",
    "unit": null,
    "deadline": "2027-01-31",
    "university": "Aalto University",
    "university_short": "Aalto",
-   "category": "Professor"
+   "category": "Other"
   },
   {
-   "title": "Assistant Professor, Experimental Quantum Physics",
-   "url": "https://www.aalto.fi/en/open-positions/assistant-professor-experimental-quantum-physics",
+   "title": "Assistant Professor in Computer Science",
+   "url": "https://www.aalto.fi/en/open-positions/assistant-professor-in-computer-science-0",
    "unit": null,
    "deadline": "2027-01-31",
    "university": "Aalto University",
@@ -794,6 +785,15 @@
    "university": "University of Oulu",
    "university_short": "Oulu",
    "category": "Other"
+  },
+  {
+   "title": "Doctoral Researcher, Process Metallurgy, Faculty of Technology",
+   "url": "https://oulunyliopisto.varbi.com/en/what:job/jobID:1005596/",
+   "unit": "Faculty of Technology, Process Metallurgy",
+   "deadline": "2027-01-31",
+   "university": "University of Oulu",
+   "university_short": "Oulu",
+   "category": "Doctoral"
   },
   {
    "title": "Postdoctoral Researcher in Biodiversity Economics",
@@ -823,15 +823,6 @@
    "category": "Postdoc"
   },
   {
-   "title": "Postdoctoral Researcher in the field of Energy and Environmental Economics",
-   "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-energy-and-environmental-economics",
-   "unit": null,
-   "deadline": "2027-01-31",
-   "university": "Aalto University",
-   "university_short": "Aalto",
-   "category": "Postdoc"
-  },
-  {
    "title": "Postdoctoral Researcher, Biochemistry / Enzymes",
    "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-biochemistry-enzymes",
    "unit": null,
@@ -839,6 +830,15 @@
    "university": "Aalto University",
    "university_short": "Aalto",
    "category": "Postdoc"
+  },
+  {
+   "title": "Professor, Energy strategy",
+   "url": "https://www.aalto.fi/en/open-positions/professor-energy-strategy",
+   "unit": null,
+   "deadline": "2027-01-31",
+   "university": "Aalto University",
+   "university_short": "Aalto",
+   "category": "Professor"
   },
   {
    "title": "Students Wanted for Summer Jobs at the School of Chemical Engineering 2027",
@@ -866,6 +866,15 @@
    "university": "University of Oulu",
    "university_short": "Oulu",
    "category": "Professor"
+  },
+  {
+   "title": "Tietojärjestelmäsunnittelijaa",
+   "url": "https://oulunyliopisto.varbi.com/en/what:job/jobID:994449/",
+   "unit": "Palvelu- ja erillisyksiköt, Sodankylän geofysiikan observatorio",
+   "deadline": "2027-01-31",
+   "university": "University of Oulu",
+   "university_short": "Oulu",
+   "category": "Other"
   },
   {
    "title": "Yliopisto-opettaja, koneensuunnittelu",
@@ -1028,6 +1037,15 @@
    "university": "Aalto University",
    "university_short": "Aalto",
    "category": "Postdoc"
+  },
+  {
+   "title": "Project Employee for developing a portable readout for anti-counterfeit labels",
+   "url": "https://www.aalto.fi/en/open-positions/project-employee-for-developing-a-portable-readout-for-anti-counterfeit-labels-0",
+   "unit": null,
+   "deadline": "2027-02-15",
+   "university": "Aalto University",
+   "university_short": "Aalto",
+   "category": "Other"
   },
   {
    "title": "Tenure-track position in Power Electronics (Assistant Professor, Associate Professor or Professor) / Tenure track -tehtävä, tehoelektroniikka",
